@@ -1,76 +1,140 @@
-# HasanRagab 0uth
+# Hasan Ragab's Manifesto
 
-### In the brightest code, through sleepless nights,
-### No bug shall shatter my coding might.
-### To those who dread a system's attack,
-### Tremble before—Hasan's hack!
+### I don't think outside the box.
+### I question who built the box.
+### Then I take it apart.
+### Understand every piece.
+### And build something that shouldn't have been possible.
 
----
+**Software Engineer · Systems Builder · Curiosity with root access.**
 
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-  <a href="https://dev.to/2hasan2" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="2hasan2" height="30" width="40" />
-  </a>
-  <a href="https://linkedin.com/in/hasan-ragab" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hasan ragab" height="30" width="40" />
-  </a>
-  <a href="https://codesandbox.io/u/hasan_mohamed_hasan" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="hasan_mohamed_hasan" height="30" width="40" />
-  </a>
-  <a href="https://www.hackerearth.com/@h01554176846" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="@h01554176846" height="30" width="40" />
-  </a>
-</p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+*Some people see a problem. I see an unfinished project.*
 
 ---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://babeljs.io/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/></a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/></a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/></a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/></a>
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
-  <a href="https://gulpjs.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gulp/gulp-plain.svg" alt="gulp" width="40" height="40"/></a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/></a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/></a>
-  <a href="https://sass-lang.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/></a>
-  <a href="https://svelte.dev" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Svelte_Logo.svg" alt="svelte" width="40" height="40"/></a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/></a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/></a>
-  <a href="https://webpack.js.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/></a>
-</p>
+## `$ whoami`
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+I'm Hasan Ragab — a software engineer who can't leave a technical problem alone.
+
+I like building things, understanding how they work underneath, questioning architectural decisions, and finding ways to make them better.
+
+Sometimes I use existing tools. Sometimes I modify them. Sometimes I spend an unreasonable amount of time building my own.
+
+I work across backend engineering, real-time communication, developer tooling, and AI.
+
+- ⚙️ Building developer tools and backend infrastructure.
+- 🎥 Engineering real-time communication systems.
+- 🧠 Exploring AI, local models, and intelligent developer tools.
+- 🚀 Building products from architecture to production.
+- 🔬 Benchmarking, profiling, optimizing, and occasionally starting arguments with my own code.
+
+**My philosophy:** Don't accept limitations just because someone else got used to them.
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=HasanRagab&langs_count=20&layout=compact&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515" alt="Top Languages" />
-</p>
+## 🚀 Things I'm Building
 
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=HasanRagab&show_icons=true&theme=radical" alt="GitHub Stats" />
-</p>
+### 🎥 [Memeting](https://meet.cairix.tech/)
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=HasanRagab&theme=radical" alt="GitHub Streak" />
-</p>
+**Real-time communication. Built from the media layer up.**
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+A meeting platform powered by WebRTC and mediasoup.
+
+- Real-time audio and video communication.
+- Screen sharing and server-side recording.
+- Collaborative whiteboard.
+- Interactive meeting features.
+- SFU infrastructure and media handling.
+
+### ⚡ [API-Geno](https://github.com/HasanRagab/api-geno)
+
+**Your OpenAPI spec called. It wants its TypeScript client back.**
+
+A TypeScript API client generator that transforms API specifications into fully typed service clients.
+
+- OpenAPI 3.x and Swagger 2.0 support.
+- Generated TypeScript services and types.
+- Runtime validation with Zod.
+- Type-safe error handling with `neverthrow`.
+- Native Fetch transport.
+- Retries, timeouts, and interceptors.
+- Watch mode and incremental generation.
+- Extensible plugin API.
+
+**The idea:** Let the specification describe the API. Let the generator handle the boring parts.
+
+### 🎓 [Cairix](https://cairix.tech/)
+
+**Making education management less chaotic.**
+
+An LMS platform built for tutors and training centers.
+
+- Courses and student management.
+- Live classes.
+- Homework and exams.
+- Educational workflows in one platform.
 
 ---
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=2Hasan2&style=for-the-badge&color=ff0000" alt="Profile views" />
-</p>
+## 🧪 Currently Exploring
+
+- Local LLMs and AI coding agents.
+- Real-time speech and AI infrastructure.
+- Distributed systems and backend architecture.
+- Performance engineering and scalability.
+- CAD/CAM software and computational geometry.
+
+I have a bad habit of turning a simple question into a research project.
+
+---
+
+## 🛠️ My Toolbox
+
+![TypeScript](https://skillicons.dev/icons?i=ts)
+![Bun](https://skillicons.dev/icons?i=bun)
+![JavaScript](https://skillicons.dev/icons?i=js)
+![Python](https://skillicons.dev/icons?i=python)
+![C](https://skillicons.dev/icons?i=c)
+![React](https://skillicons.dev/icons?i=react)
+![Vite](https://skillicons.dev/icons?i=vite)
+![Tailwind](https://skillicons.dev/icons?i=tailwind)
+![Node.js](https://skillicons.dev/icons?i=nodejs)
+![Bash](https://skillicons.dev/icons?i=bash)
+![Linux](https://skillicons.dev/icons?i=linux)
+![Git](https://skillicons.dev/icons?i=git)
+![Figma](https://skillicons.dev/icons?i=figma)
+
+**Beyond the icons:**
+
+- **Backend:** Bun, TypeScript, API design, OpenAPI.
+- **Validation:** Zod.
+- **Real-time:** WebRTC, mediasoup, WebSockets.
+- **AI/ML:** PyTorch, Ollama, local models.
+- **Infrastructure:** Linux, Docker, GitHub Actions.
+- **Frontend:** React, Vite, Tailwind CSS.
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=HasanRagab&show_icons=true&theme=radical&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=HasanRagab&theme=radical&hide_border=true)
+![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=HasanRagab&langs_count=10&layout=compact&theme=radical&hide_border=true)
+
+---
+
+## 🌐 Find Me Around the Internet
+
+[![DEV.to](https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/2hasan2)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hasan-ragab)
+[![CodeSandbox](https://img.shields.io/badge/CodeSandbox-151515?style=for-the-badge&logo=codesandbox&logoColor=white)](https://codesandbox.io/u/hasan_mohamed_hasan)
+[![HackerEarth](https://img.shields.io/badge/HackerEarth-2C3454?style=for-the-badge&logo=hackerearth&logoColor=white)](https://www.hackerearth.com/@h01554176846)
+
+---
+
+**"I was just trying to fix one thing."**
+
+*— 3 days, 14 commits, and a completely different architecture later.*
+
+![Profile Views](https://komarev.com/ghpvc/?username=2Hasan2&style=for-the-badge&color=red)
+
